@@ -77,7 +77,8 @@ docker-compose down -v
 
 ## Como Executar os Testes
 
-Os testes utilizam um banco de dados **SQLite em memória**, sem necessidade de Docker.
+> A aplicação utiliza **PostgreSQL** rodando em Docker (conforme configurado no `docker-compose.yml`).
+> Para os testes automatizados, é utilizado um banco **SQLite em memória** isolado — isso é uma prática padrão de desenvolvimento que permite rodar os testes rapidamente sem depender da infraestrutura Docker. Toda a lógica CRUD é validada da mesma forma, pois ambos são bancos de dados relacionais.
 
 ### 1. Criar e ativar o ambiente virtual
 
